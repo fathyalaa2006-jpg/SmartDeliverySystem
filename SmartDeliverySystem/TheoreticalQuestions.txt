@@ -1,0 +1,62 @@
+ Question 1 
+
+public struct DeliveryAddress
+{
+    public string City;
+    public string Street;
+}
+
+public class Customer
+{
+    public string Name;
+}
+
+ 
+ a) What happens when a DeliveryAddress variable is copied into another variable and the copy is modified?
+
+Answer:
+
+DeliveryAddress is a Value Type (Struct). When a variable is copied, a separate copy is created.
+Modifying the copy does not affect the original variable.
+
+
+b) What happens when a Customer variable is copied into another variable and one variable modifies the object
+
+
+Answer:
+
+Customer is a Reference Type (Class). When a variable is copied, both variables refer to the same object.
+Modifying the object through one variable affects the other variable.
+
+
+
+Question 2 
+
+public struct Shipment
+{
+    public string TrackingCode;
+    public string Description;
+    public double Weight;
+    public decimal DeliveryFee;
+}
+
+a) Identify at least three problems with this design from an encapsulation perspective.
+
+Answer:
+
+1. All fields are public, so anyone can access and modify them directly.
+2. There is no validation for assigned values.
+3. The data is not protected from invalid modifications.
+4. There is no control over how the data is modified.
+
+b) How can private fields and public properties improve this design?
+
+Answer:
+
+Using private fields and public properties improves encapsulation by:
+
+1. Protecting data from direct access.
+2. Controlling how data is modified.
+3. Applying validation before assigning values.
+4. Preventing invalid data from being stored.
+
